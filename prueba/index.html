@@ -2416,9 +2416,8 @@ function toggleAcc(btn) {
   if (!header || !hero) return;
   function update() {
     ticking = false;
-    var r = header.getBoundingClientRect();
     var open = menu && menu.classList.contains('active');
-    header.classList.toggle('is-top', hero.getBoundingClientRect().bottom > r.top + r.height / 2 && !open);
+    header.classList.toggle('is-top', window.scrollY < 10 && !open);
     document.documentElement.classList.toggle('menu-open', !!open);
   }
   window.addEventListener('scroll', function () { if (!ticking) { ticking = true; requestAnimationFrame(update); } }, { passive: true });
