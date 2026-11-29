@@ -1630,6 +1630,11 @@ img.hs-bg[data-slide="3"] { object-position: 70% 50%; filter: brightness(.62) sa
 header { transition: background-color .4s ease, border-color .4s ease, box-shadow .4s ease; }
 .nav-logo, .nav-logo em, nav.nav-links a, .btn-outline, .hamburger { transition: color .4s ease, background-color .3s ease, border-color .4s ease, text-shadow .4s ease; }
 nav.nav-links { gap: 1.75rem; margin-left: auto; } /* enlaces agrupados a la derecha junto a WhatsApp, como en santanaycia.cl */
+/* Escritorio: barra y franja superior con el mismo ancho que el contenido del hero
+   (logo alineado con el título; WhatsApp con el borde derecho del formulario) */
+@media (min-width: 969px) {
+  .header-inner, .topbar-inner { box-sizing: border-box; width: calc(100% - 8rem); max-width: calc(1300px - 4rem); padding-left: 0; padding-right: 0; }
+}
 nav.nav-links a { position: relative; padding: .35rem 0; border-radius: 0; font-size: 14px; letter-spacing: .02em; text-transform: none; color: var(--charcoal); opacity: .82; }
 nav.nav-links a::after { content: ""; position: absolute; left: 0; right: 0; bottom: -4px; height: 1.5px; background: currentColor; transform: scaleX(0); transform-origin: left; transition: transform .5s cubic-bezier(.19,1,.22,1); }
 nav.nav-links a:hover, nav.nav-links a.is-active { background: none; color: var(--navy); opacity: 1; }
