@@ -1629,7 +1629,7 @@ img.hs-bg[data-slide="3"] { object-position: 70% 50%; filter: brightness(.62) sa
 ═══════════════════════════════════════════ */
 header { transition: background-color .4s ease, border-color .4s ease, box-shadow .4s ease; }
 .nav-logo, .nav-logo em, nav.nav-links a, .btn-outline, .hamburger { transition: color .4s ease, background-color .3s ease, border-color .4s ease, text-shadow .4s ease; }
-nav.nav-links { gap: 1.75rem; }
+nav.nav-links { gap: 1.75rem; margin-left: auto; } /* enlaces agrupados a la derecha junto a WhatsApp, como en santanaycia.cl */
 nav.nav-links a { position: relative; padding: .35rem 0; border-radius: 0; font-size: 14px; letter-spacing: .02em; text-transform: none; color: var(--charcoal); opacity: .82; }
 nav.nav-links a::after { content: ""; position: absolute; left: 0; right: 0; bottom: -4px; height: 1.5px; background: currentColor; transform: scaleX(0); transform-origin: left; transition: transform .5s cubic-bezier(.19,1,.22,1); }
 nav.nav-links a:hover, nav.nav-links a.is-active { background: none; color: var(--navy); opacity: 1; }
@@ -1687,9 +1687,6 @@ header.is-top .hamburger:hover { background: rgba(255,255,255,.12); }
       <a href="#contacto">Contacto</a>
     </nav>
     <div class="nav-ctas">
-      <a href="mailto:contacto@exigetuseguro.cl?subject=Consulta%20desde%20exigetuseguro.cl&amp;body=Hola%2C%20quiero%20hacer%20una%20consulta%20sobre%20mi%20seguro.%0A%0ANombre%3A%0ATel%C3%A9fono%3A%0ATipo%20de%20seguro%3A%0ACompa%C3%B1%C3%ADa%20aseguradora%3A%0ABreve%20descripci%C3%B3n%20de%20lo%20ocurrido%3A%0A%0A%28Puedes%20adjuntar%20tu%20p%C3%B3liza%20o%20la%20carta%20de%20rechazo%20a%20este%20correo.%29%0A" class="btn-outline" aria-label="Escribir un correo a contacto@exigetuseguro.cl">
-        <i class="fas fa-envelope"></i> Correo
-      </a>
       <a href="https://wa.me/56979939868" class="btn-solid">
         <i class="fab fa-whatsapp"></i> WhatsApp
       </a>
